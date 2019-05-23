@@ -31,7 +31,7 @@
 ## Is it a Skyblock, or is it an Overworld?
 Yes. Both. You start off in a void world and the pack's intended progression will take you to other dimensions.
 
-## Are there any guides or trips and tricks for the pack?
+## Are there any guides or a "Tips and Tricks" collection for the pack?
 [Kel started one here with others like fGravity contributing to it.](https://docs.google.com/document/d/1LJQhp3Wzj4WjsZbt3Rv6_P5pzTPvepFT615D6aQowo0/edit?usp=sharing)
 
 ## Can I edit Xaero's Minimap or The One Probe configs?
